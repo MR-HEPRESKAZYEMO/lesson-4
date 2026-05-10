@@ -18,22 +18,15 @@ class Pc(Tech):
 
     def hi(self):
         print('Я персональний комп')
-
-class Price:
-    def price(self):
+    def Money(self):
         print('Я коштую 25000')
-
-
-
-
 
 t = Tech('Техніка', price=25000)
 pc = Pc()
-p = Price()
 
 
 t.hi()
 pc.hi()
-p.price()
+pc.Money()
 
 
